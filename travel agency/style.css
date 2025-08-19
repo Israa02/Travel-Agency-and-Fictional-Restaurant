@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap');
+
+body {
+  font-family: 'Ubuntu', sans-serif;
+}
+
+/* Hero section (tes effets + améliorations) */
+.hero {
+  background-image:
+    radial-gradient(circle, rgba(161, 242, 255, 0.7) 0%, rgba(50, 50, 50, 0.7) 80%),
+    url('agence-voyage.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  color: #fff;
+  padding: 0 15px;
+}
+
+.hero:hover {
+  background-image:
+    linear-gradient(transparent, transparent),
+    url('agence-voyage.jpg');
+  color: #FEFBC7;
+  text-shadow: 6px 6px 5px #280A3E;
+}
+
+/* Cards uniformisées */
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Formulaire (garde ton image + améliore lisibilité) */
+#contact {
+  background: url(https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2022/02/11171306/flight-1600x900.jpg) center/cover no-repeat;
+}
+
+#contact .container {
+  background-color: rgba(0,0,0,0.7);
+}
+
+#contact input,
+#contact textarea {
+  background-color: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: white;
+}
+
+#contact input::placeholder,
+#contact textarea::placeholder {
+  color: rgba(255,255,255,0.8);
+}
+
+
+/* #contact button {
+  background-color: #285ace;
+  border: none;
+} */
+
+/* Responsive : on garde tes media queries originales */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}

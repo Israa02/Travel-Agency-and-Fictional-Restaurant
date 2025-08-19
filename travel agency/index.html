@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaTravel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#logo">
+      <strong><img src="logo.png" alt="Logo" width="50" height="40" class="d-inline-block align-text-top me-2">
+      NovaTravel</strong>
+      
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#hsection">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tours">Tours</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- hero section -->
+<section class="hero text-center text-white d-flex flex-column justify-content-center align-items-center" id="hsection">
+  <div class="text px-3" data-aos="zoom-in" data-aos-duration="1200">
+    <h1 class="display-4 fw-bold">Explore the World with NovaTravel</h1>
+    <p class="lead">Your journey begins here – discover breathtaking destinations, unforgettable tours, and personalized travel experiences</p>
+    <a href="#destinations" class="btn btn-primary btn-lg mt-3 shadow">Book Your Destination Now</a>
+  </div>
+</section>
+
+<!-- destinations -->
+<section id="destinations" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4" data-aos="fade-down">Top Destinations</h2>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="card h-100 shadow-sm">
+          <img src="paris.jpeg" class="card-img-top" alt="Paris">
+          <div class="card-body">
+            <h5 class="card-title">Paris, France</h5>
+            <p class="card-text">Discover the City of Light with its iconic landmarks. </p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card h-100 shadow-sm">
+          <img src="egypt.jpeg" class="card-img-top" alt="Egypt">
+          <div class="card-body">
+            <h5 class="card-title">Cairo, Egypt </h5>
+            <p class="card-text">Discover the pyramids, the Nile, and a millennia-old historical richness.</p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="card h-100 shadow-sm">
+          <img src="japon.jpeg" class="card-img-top" alt="Tokyo">
+          <div class="card-body">
+            <h5 class="card-title">Tokyo, Japan</h5>
+            <p class="card-text">Explore the fusion of tradition and technology in this incredible city. </p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tours section : accordion -->
+<section class="container py-5" data-aos="fade-right" id="tours">
+  <h2 class="fw-bold text-center mb-4">Our Tours</h2>
+
+  <div class="accordion" id="toursAccordion">
+
+    <!-- paris accordion -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingParis">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tour1" aria-expanded="true" aria-controls="tour1">
+          🇫🇷 Paris Tour
+        </button>
+      </h2>
+      <div id="tour1" class="accordion-collapse collapse show" data-bs-parent="#toursAccordion">
+        <div class="accordion-body">
+          At the heart of European elegance, <strong>Our Paris</strong>-based office focuses on luxury, fashion, cosmetics, and gourmet packaging.
+          Our team collaborates with French and international brands to create high-end packaging that embodies sophistication and sustainability.
+          From artisanal box design to eco-conscious materials, we ensure your product makes an unforgettable first impression.
+          <br>
+          <a href="#" class="btn btn-sm btn-outline-primary mt-2">View details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- egypt accordion -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingEgypt">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tour2" aria-expanded="false" aria-controls="tour2">
+          🇪🇬 Egypt Tour
+        </button>
+      </h2>
+      <div id="tour2" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+        <div class="accordion-body">
+          <strong>Our Cairo</strong> team serves as a strategic hub for packaging in North Africa and the Middle East.
+          We understand the local consumer market and offer cost-effective, scalable solutions for industries such as food, agriculture, pharmaceuticals, and exports.
+          Our focus is on durability, efficiency, and affordability, without compromising on visual appeal.
+          <br>
+          <a href="#" class="btn btn-sm btn-outline-primary mt-2">View details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- tokyo accordion -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTokyo">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tour3" aria-expanded="false" aria-controls="tour3">
+          🇯🇵 Japan Tour
+        </button>
+      </h2>
+      <div id="tour3" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+        <div class="accordion-body">
+          In Japan, packaging is an art form. <strong>Tokyo team</strong> merges minimalism, technology, and precision with deep cultural sensitivity.
+          Whether it’s for electronics, beauty, or premium foods, we offer cutting-edge, aesthetically refined packaging that reflects the high expectations of Japanese consumers.
+          <br>
+          <a href="#" class="btn btn-sm btn-outline-primary mt-2">View details</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- contact section -->
+<section class="py-5" id="contact" data-aos="fade-up">
+  <div class="container bg-dark p-5 rounded shadow text-white">
+    <h2 class="fw-bold text-center mb-4">Contact Us</h2>
+    <form>
+      <div class="mb-3">
+        <label class="form-label">Name:</label>
+        <input type="text" class="form-control" placeholder="Your Name">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Email:</label>
+        <input type="email" class="form-control" placeholder="name@example.com">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Destination of Interest:</label>
+        <input type="text" class="form-control" placeholder="Destination">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Message:</label>
+        <textarea class="form-control" rows="3"></textarea>
+      </div>
+      <button class="btn btn-primary w-100">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- footer section -->
+<footer class=" text-center py-3">
+  <p class="mb-0">&copy; 2025 NovaTravel. All Rights Reserved.</p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>
